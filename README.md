@@ -60,20 +60,70 @@ Coming from four years designing B2B digital products, I approach engineering wi
 
 ## 📂 Featured Projects
 
-### [nautical-retail-sales-forecasting](https://github.com/rafaelreisfg/nautical-retail-sales-forecasting) *(publishing soon)*
-End-to-end data pipeline, exploratory analysis, and predictive modeling for a nautical retail chain.
-- Modeled and deployed a 24-table relational schema in PostgreSQL from raw datasets.
-- Conducted exploratory SQL analysis and fixed time-series bias via a calendar table, recovering 78 days dropped by a misplaced `LEFT JOIN` filter.
-- Built a Python (Pandas) sales forecasting model with time-based train/test split (preventing data leakage) and a cosine-similarity product recommendation system.
+### [lh-nautical-data-pipeline](https://github.com/rafaelreisfg/lh-nautical-data-pipeline)
 
-`Python` · `Pandas` · `PostgreSQL` · `SQL` · `Machine Learning`
+End-to-end data engineering, SQL analytics, and machine learning pipeline for a nautical retail chain.
 
-### [fitlife-gym-database](https://github.com/rafaelreisfg/fitlife-gym-database)
+* Built an automated PostgreSQL schema generator and idempotent bulk-ingestion pipeline (`COPY`) for a 24-table relational dataset.
+* Conducted SQL customer segmentation and fixed time-series bias using a `generate_series` calendar spine, recovering 78 zero-sale days dropped by a misplaced `LEFT JOIN` filter.
+* Developed a leakage-free demand forecasting baseline (3-month moving average evaluated via MAE/WMAPE) and a sparse-matrix item-item cosine similarity recommender system.
+
+<kbd>Python</kbd> · <kbd>PostgreSQL</kbd> · <kbd>SQL</kbd> · <kbd>Pandas</kbd> · <kbd>Scikit-Learn</kbd> · <kbd>ETL</kbd>
+
+---
+
+### [gym-management-relational-db](https://github.com/rafaelreisfg/gym-management-relational-db)
+
 Relational database architecture and implementation for a gym management system.
-- Designed the complete Entity-Relationship (ER) diagram, normalization rules, and referential integrity constraints.
-- Implemented full DDL and DML scripts in MySQL.
 
-`MySQL` · `Database Modeling` · `SQL`
+* Designed the complete Entity-Relationship (ER) diagram, normalization rules, and referential integrity constraints.
+* Implemented full DDL and DML scripts in MySQL to support member subscriptions, workout plans, and staff operations.
+
+<kbd>MySQL</kbd> · <kbd>Database Modeling</kbd> · <kbd>SQL</kbd>
+
+---
+
+### [gitergeist-git-automation](https://github.com/rafaelreisfg/gitergeist-git-automation)
+
+CLI automation tool designed to streamline daily Git workflows and repository management.
+
+* Automated repetitive version-control routines, reducing manual command overhead and standardizing commit/branch operations.
+* Built modular command execution with clear terminal feedback for faster developer productivity.
+
+<kbd>Python</kbd> · <kbd>Git</kbd> · <kbd>CLI Automation</kbd>
+
+---
+
+### [flask-ocr-translator](https://github.com/rafaelreisfg/flask-ocr-translator)
+
+Web application that extracts text from images using Optical Character Recognition (OCR) and translates it across languages.
+
+* Built a Python/Flask backend integrating image text extraction with automated language translation pipelines.
+* Created a responsive web interface allowing users to upload images and retrieve translated text seamlessly.
+
+<kbd>Python</kbd> · <kbd>Flask</kbd> · <kbd>OCR</kbd> · <kbd>HTML5</kbd> · <kbd>CSS3</kbd>
+
+---
+
+### [flask-fuel-calculator](https://github.com/rafaelreisfg/flask-fuel-calculator)
+
+Web utility built with Flask to compare fuel efficiency and calculate cost-effectiveness between ethanol and gasoline.
+
+* Implemented server-side input validation and consumption ratio logic in Python/Flask.
+* Designed a clean, lightweight front-end interface for instant driver decision-making.
+
+<kbd>Python</kbd> · <kbd>Flask</kbd> · <kbd>HTML5</kbd> · <kbd>CSS3</kbd>
+
+---
+
+### [flask-bmi-calculator](https://github.com/rafaelreisfg/flask-bmi-calculator)
+
+Interactive Body Mass Index (BMI) calculator web application developed with Python and Flask.
+
+* Processed user anthropometric inputs on the backend to compute BMI scores and classify health ranges dynamically.
+* Structured reusable HTML templates and styling for a straightforward user experience.
+
+<kbd>Python</kbd> · <kbd>Flask</kbd> · <kbd>HTML5</kbd> · <kbd>CSS3</kbd>
 
 ---
 
