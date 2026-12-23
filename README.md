@@ -62,68 +62,71 @@ Coming from four years designing B2B digital products, I approach engineering wi
 
 ### [lh-nautical-data-pipeline](https://github.com/rafaelreisfg/lh-nautical-data-pipeline)
 
-End-to-end data engineering, SQL analytics, and machine learning pipeline for a nautical retail chain.
+End-to-end data engineering, SQL analytics, and machine learning pipeline for a nautical retail chain (LH Nautical).
 
-* Built an automated PostgreSQL schema generator and idempotent bulk-ingestion pipeline (`COPY`) for a 24-table relational dataset.
-* Conducted SQL customer segmentation and fixed time-series bias using a `generate_series` calendar spine, recovering 78 zero-sale days dropped by a misplaced `LEFT JOIN` filter.
-* Developed a leakage-free demand forecasting baseline (3-month moving average evaluated via MAE/WMAPE) and a sparse-matrix item-item cosine similarity recommender system.
+- Built an automated PostgreSQL schema generator and idempotent bulk-ingestion pipeline (`COPY`) for a 24-table relational dataset.
+- Conducted SQL customer segmentation and fixed time-series bias using a `generate_series` calendar spine, recovering 78 zero-sale days dropped by a misplaced `LEFT JOIN` filter.
+- Developed a leakage-free demand forecasting baseline (3-month moving average evaluated via MAE/WMAPE) and a sparse-matrix item-item cosine similarity recommender system.
 
 <kbd>Python</kbd> · <kbd>PostgreSQL</kbd> · <kbd>SQL</kbd> · <kbd>Pandas</kbd> · <kbd>Scikit-Learn</kbd> · <kbd>ETL</kbd>
 
 ---
 
+### [django-event-manager](https://github.com/rafaelreisfg/django-event-manager) — [Live Demo](https://rafael-reis-sistema-django.onrender.com)
+
+Full-stack event management web application (**Event Horizon**) built with Django and deployed to production on Render.
+
+- Implemented user authentication (registration, login, logout) with case-insensitive uniqueness checks, `@login_required` route protection, and Django `messages` feedback.
+- Built a complete event CRUD with chronological ordering, live search and status filtering, proper date/time handling, and CSRF-protected `POST` deletion with a confirmation modal.
+- Configured production deployment with Gunicorn, WhiteNoise static asset serving, environment-based `SECRET_KEY`/`DEBUG`, and a responsive custom dark-mode UI in pure CSS.
+
+<kbd>Python</kbd> · <kbd>Django</kbd> · <kbd>SQLite</kbd> · <kbd>HTML5</kbd> · <kbd>CSS3</kbd> · <kbd>Gunicorn</kbd> · <kbd>Render</kbd>
+
+---
+
 ### [gym-management-relational-db](https://github.com/rafaelreisfg/gym-management-relational-db)
 
-Relational database architecture and implementation for a gym management system.
+Normalized MySQL relational database architecture and implementation for a gym management system.
 
-* Designed the complete Entity-Relationship (ER) diagram, normalization rules, and referential integrity constraints.
-* Implemented full DDL and DML scripts in MySQL to support member subscriptions, workout plans, and staff operations.
+- Designed the relational model with supertype/subtype payment modeling, normalization rules, and referential integrity constraints.
+- Implemented DDL/DML scripts alongside triggers, stored procedures, and business rule test suites.
 
-<kbd>MySQL</kbd> · <kbd>Database Modeling</kbd> · <kbd>SQL</kbd>
+<kbd>MySQL</kbd> · <kbd>SQL</kbd> · <kbd>Data Modeling</kbd> · <kbd>DDL/DML</kbd>
 
 ---
 
 ### [gitergeist-git-automation](https://github.com/rafaelreisfg/gitergeist-git-automation)
 
-CLI automation tool designed to streamline daily Git workflows and repository management.
+Desktop Git automation tool designed to streamline daily version-control workflows.
 
-* Automated repetitive version-control routines, reducing manual command overhead and standardizing commit/branch operations.
-* Built modular command execution with clear terminal feedback for faster developer productivity.
+- Built a desktop application using Python, Flask, PyWebView, and PyAutoGUI to automate repetitive Git operations.
+- Packaged the tool as a standalone executable with PyInstaller for frictionless local usage.
 
-<kbd>Python</kbd> · <kbd>Git</kbd> · <kbd>CLI Automation</kbd>
+<kbd>Python</kbd> · <kbd>Flask</kbd> · <kbd>PyWebView</kbd> · <kbd>PyAutoGUI</kbd> · <kbd>PyInstaller</kbd> · <kbd>Git</kbd>
 
 ---
 
 ### [flask-ocr-translator](https://github.com/rafaelreisfg/flask-ocr-translator)
 
-Web application that extracts text from images using Optical Character Recognition (OCR) and translates it across languages.
+Web application combining Optical Character Recognition (OCR) and automated translation.
 
-* Built a Python/Flask backend integrating image text extraction with automated language translation pipelines.
-* Created a responsive web interface allowing users to upload images and retrieve translated text seamlessly.
+- Built a Python/Flask backend with EasyOCR to extract text from uploaded images and translate content into Portuguese.
+- Added plain-text export functionality so users can reuse extracted and translated results directly.
 
-<kbd>Python</kbd> · <kbd>Flask</kbd> · <kbd>OCR</kbd> · <kbd>HTML5</kbd> · <kbd>CSS3</kbd>
-
----
-
-### [flask-fuel-calculator](https://github.com/rafaelreisfg/flask-fuel-calculator)
-
-Web utility built with Flask to compare fuel efficiency and calculate cost-effectiveness between ethanol and gasoline.
-
-* Implemented server-side input validation and consumption ratio logic in Python/Flask.
-* Designed a clean, lightweight front-end interface for instant driver decision-making.
-
-<kbd>Python</kbd> · <kbd>Flask</kbd> · <kbd>HTML5</kbd> · <kbd>CSS3</kbd>
+<kbd>Python</kbd> · <kbd>Flask</kbd> · <kbd>EasyOCR</kbd> · <kbd>OCR</kbd> · <kbd>NLP</kbd> · <kbd>Computer Vision</kbd>
 
 ---
 
-### [flask-bmi-calculator](https://github.com/rafaelreisfg/flask-bmi-calculator)
+## 🧰 More Projects & Engineering Foundations
 
-Interactive Body Mass Index (BMI) calculator web application developed with Python and Flask.
+- **[flask-bmi-calculator](https://github.com/rafaelreisfg/flask-bmi-calculator)** — Lightweight web application built with Python and Flask for Body Mass Index (BMI) calculation and WHO health classification.  
+  <kbd>Python</kbd> · <kbd>Flask</kbd> · <kbd>HTML5</kbd> · <kbd>CSS3</kbd>
 
-* Processed user anthropometric inputs on the backend to compute BMI scores and classify health ranges dynamically.
-* Structured reusable HTML templates and styling for a straightforward user experience.
+- **[flask-fuel-calculator](https://github.com/rafaelreisfg/flask-fuel-calculator)** — Web application built with Python, Flask, Jinja2, and Bootstrap to compare ethanol and gasoline prices and calculate the most cost-effective fuel option.  
+  <kbd>Python</kbd> · <kbd>Flask</kbd> · <kbd>Jinja2</kbd> · <kbd>Bootstrap</kbd>
 
-<kbd>Python</kbd> · <kbd>Flask</kbd> · <kbd>HTML5</kbd> · <kbd>CSS3</kbd>
+- **[python-backend-data-fundamentals](https://github.com/rafaelreisfg/python-backend-data-fundamentals)** — Hands-on Python engineering repository covering OOP, data structures, data analysis (Pandas/Jupyter), and web development with Flask.  
+  <kbd>Python</kbd> · <kbd>OOP</kbd> · <kbd>Pandas</kbd> · <kbd>Jupyter</kbd> · <kbd>Flask</kbd>
 
 ---
 
